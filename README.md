@@ -1,5 +1,5 @@
 # Pink Diamond Shop
-
+Url: https://pink-diamond.vercel.app/
 ## Overview
 A modern e-commerce platform for luxury diamond jewelry.
 
@@ -11,7 +11,7 @@ A modern e-commerce platform for luxury diamond jewelry.
 ## Installation
 ```bash
 git clone <repository-url>
-cd pink-diamond-shop
+cd pink-diamond
 npm install
 npm start
 ```
